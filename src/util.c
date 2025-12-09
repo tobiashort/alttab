@@ -479,7 +479,7 @@ int drawMultiLine(Drawable d, XftFont * font,
             }
             break;
         }
-        x += (width - ext.width) / 2;   // center
+        // x += (width - ext.width) / 2;   // center
         XftDrawStringUtf8(xftdraw, xftcolor, font, x + ext.x, y + ext.y,
                           (unsigned char *)line, line_clen);
         if (debug > 0) {
